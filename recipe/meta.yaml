@@ -3,7 +3,7 @@
 
 package:
   name: r-deeptime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1fc2197e6085bb34bc97db81e9e3f964325d8748a2f59b39381656a3a86f28df
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
