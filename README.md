@@ -21,7 +21,6 @@ timescales to their visualizations.
 Other functions are also included to assist with other areas of deep time
 visualization.
 
-
 Current build status
 ====================
 
